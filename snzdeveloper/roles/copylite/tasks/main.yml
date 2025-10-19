@@ -1,0 +1,5 @@
+#SPDX-License-Identifier: MIT-0
+---
+# tasks file for copylite
+- name: Start copylite role
+  import_tasks: copylite.yml
